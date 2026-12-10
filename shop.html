@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Makeup Shop</title>
+    <link rel="stylesheet" href="shopstyle.css">
+    <form action="shop.php" method="post"></form>
+    <script src="shop.js"></script>
+</head>
+<body>
+
+<h1 class="title" id="title">Glow_Shop </h1>
+
+<div class="products">
+
+    <div class="product">
+        <img src="fondation.jpg" alt="fondation">
+        <h3> Liquid Fondation</h3>
+        <p>65dt</p>
+        <button onclick="addToCart('fondation', 65)">Add to Cart</button>
+        
+    </div>
+
+    <div class="product">
+        <img src="concealer.jpg" alt="concealer">
+        <h3> concealer</h3>
+        <p>40dt</p>
+        <button onclick="addToCart('concealer', 40)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="palette.jpg" alt="palette">
+        <h3>Eye_Shadow</h3>
+        <p>50dt</p>
+        <button onclick="addToCart('Eye_Shadow',50)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="browsoap.jpg" alt="brow">
+        <h3>Brow_Soap</h3>
+        <p>10dt</p>
+        <button onclick="addToCart('browsoap',10)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="brushes.jpg" alt="brushes">
+        <h3>Brushes</h3>
+        <p>18dt</p>
+        <button onclick="addToCart('Brushes', 18)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="highlighter.jpg" alt="highlighter">
+        <h3>Hilighter</h3>
+        <p>38dt</p>
+        <button onclick="addToCart('Hilighter', 38)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="glosse1.jpg" alt="glosse">
+        <h3>Rare_Beauty</h3>
+        <p>35dt</p>
+        <button onclick="addToCart('Rare_Beauty', 35)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="glosse2.jpg" alt="glosse">
+        <h3>Two_Glosses</h3>
+        <p>42dt</p>
+        <button onclick="addToCart('Two_Glosses', 42)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="kiko.jpg" alt="kiko">
+        <h3>Kiko_Glow</h3>
+        <p>22dt</p>
+        <button onclick="addToCart('Kiko_Glow', 22)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="kiko2.jpg" alt="kiko">
+        <h3>Kiko</h3>
+        <p>18dt</p>
+        <button onclick="addToCart('kiko', 18)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="maskara.jpg" alt="maskara">
+        <h3>Maskara</h3>
+        <p>16dt</p>
+        <button onclick="addToCart('Maskara', 16)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="lipmask.jpg" alt="lipmask">
+        <h3>Lip_Mask</h3>
+        <p>17dt</p>
+        <button onclick="addToCart('lipmask', 17)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="primer.jpg" alt="primer">
+        <h3>Primer</h3>
+        <p>23dt</p>
+        <button onclick="addToCart('primer', 23)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="sticks.jpg" alt="sticks">
+        <h3>Lip_Stick</h3>
+        <p>18dt</p>
+        <button onclick="addToCart('Lip_Stick',18)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="dior.jpg" alt="dior">
+        <h3>Hilight</h3>
+        <p>52dt</p>
+        <button onclick="addToCart('hilight', 52)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="eyeliner.jpg" alt="eyeliner">
+        <h3>Eyeliner</h3>
+        <p>17dt</p>
+        <button onclick="addToCart('eyeliner', 17)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="blush.jpg" alt="blush">
+        <h3>Blush</h3>
+        <p>32dt</p>
+        <button onclick="addToCart('Blush', 32)">Add to Cart</button>
+    </div>
+   
+    <div class="product">
+        <img src="blender.jpg" alt="blender">
+        <h3>Beauty_Blender</h3>
+        <p>8dt</p>
+        <button onclick="addToCart('Blender', 8)">Add to Cart</button>
+    </div>
+   
+</div>
+<button onclick="confirmOrder()" class="btn" id="bt">Confirm Order</button>
+
+
+</body>
+</html>
